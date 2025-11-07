@@ -1,0 +1,32 @@
+[
+  {
+    "requestId": 101,
+    "customerName": "Ramesh Patil",
+    "source": "A",
+    "destination": "C",
+    "route": ["A", "B", "C"],
+    "totalTime": 270,
+    "totalCost": 300,
+    "criteria": "time"
+  },
+  {
+    "requestId": 102,
+    "customerName": "Priya Sharma",
+    "source": "X",
+    "destination": "Z",
+    "route": ["X", "Y", "Z"],
+    "totalTime": 180,
+    "totalCost": 450,
+    "criteria": "cost"
+  },
+  {
+    "requestId": 103,
+    "customerName": "Raj Kumar",
+    "source": "P",
+    "destination": "R",
+    "route": ["P", "Q", "R"],
+    "totalTime": 120,
+    "totalCost": 200,
+    "criteria": "hops"
+  }
+]

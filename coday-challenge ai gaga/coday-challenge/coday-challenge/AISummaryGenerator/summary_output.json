@@ -1,0 +1,14 @@
+[
+  {
+    "requestId": 101,
+    "summary": "The fastest route from A to C passes through B, taking about 4.5 hours with a total cost of ₹300."
+  },
+  {
+    "requestId": 102,
+    "summary": "The most cost-effective route from X to Z passes through Y, taking about 3 hours with a total cost of ₹450."
+  },
+  {
+    "requestId": 103,
+    "summary": "The most direct route from P to R passes through Q, taking about 2 hours with a total cost of ₹200."
+  }
+]
